@@ -1,6 +1,6 @@
 # PhX Save Tool
 
-A homebrew application for PlayStation 5 to browse installed applications, view PS5 trophies, and manage PS4 and PS5 saves using console storage or USB.
+A homebrew application for PlayStation 5 to browse installed applications, view PS5 trophies, and manage PS4 and PS5 saves using console storage, USB, or your own cloud storage.
 
 Back up your progress, restore an earlier copy, import saves into your current account, and bring supported Apollo PS4 exports to your PS5—all through a controller-friendly interface.
 
@@ -11,6 +11,7 @@ Back up your progress, restore an earlier copy, import saves into your current a
 - Back up PS5 trophies to Console or USB as a single ZIP and restore them to the current account, including another account or another PS5.
 - Browse PS4 and PS5 save containers and inspect their size, date, profile, and available descriptions.
 - Back up selected saves to the console or a connected USB drive.
+- Send save and trophy backups to your own Google Drive, OneDrive, Dropbox, or FTP server, and restore them from there.
 - Restore backups with a review screen and a separate confirmation.
 - Import supported saves from another user into the current account while preserving the source.
 - Import decrypted PS4 ZIP exports from Apollo Save Tool, including automatic creation and registration of missing slots.
@@ -22,11 +23,13 @@ PS4 support covers save management in **Saves**. **Installed** and **Trophies** 
 ## Getting started
 
 1. Use a PS5 with a compatible homebrew environment and Legacy/system access enabled.
-2. Install the Save Tool PKG using your usual package installer.
+2. Install the PhX Save Tool PKG using your usual package installer.
 3. Sign in to the local profile that should own the saves or trophies, then launch the application.
 4. Connect your USB drive before opening the application if you plan to use USB backups or imports.
 
 The application creates its working directory at `/data/PhXSaveTool/` after obtaining the required access.
+
+> **Updating from 1.003.000 or earlier (Save Tool Manager):** those versions used a folder named `SaveToolManager`, on the console and on USB. From 1.004.000 the application renames it to `PhXSaveTool` when it starts, and does the same on a USB drive when it is connected, so existing backups stay available. Cloud folders keep their names. If you still use an earlier version, read every `PhXSaveTool` path in this guide as `SaveToolManager`.
 
 **Close the game before backing up, importing, or restoring its saves.** Keep the USB connected and let the operation finish before closing the application. Keep an independent copy of saves you want to preserve.
 
@@ -43,13 +46,27 @@ Open **Trophies** to view installed PS5 applications with trophy data. Select a 
 1. Open **Saves** and select a game.
 2. Select the slot to copy. To copy several slots, mark each one with **Square**.
 3. Choose **Backup** with **L1 / R1**, then press **X**.
-4. Choose **Console** or **USB**, and select the destination device if more than one is listed.
+4. Choose **Console**, **USB**, or the connected backup service, and select the destination device if more than one is listed.
 5. Check the selected slots and available space, then press **X** to start.
 6. Wait for the completion notification.
 
 Each backup is saved in a new folder and checked before it is listed as complete. The original save remains unchanged. Completed backups appear in **Restore save**, showing their Console or USB location, and remain available after reopening the application.
 
 A slot in PhX Save Tool is a save container exposed by the console. A game may store several in-game save slots inside one container; those internal slots are not listed separately.
+
+## Connect a backup service
+
+Open **Menu → Services** to send backups to storage you own: **Google Drive**, **OneDrive**, **Dropbox**, or an **FTP** server. Only one service can be connected at a time.
+
+- **Google Drive and OneDrive:** the application shows a code. On a phone or computer, open the sign-in address shown on screen, sign in, and type that code. The screen continues on its own once you approve the access.
+- **Dropbox:** scan the QR code with your phone, sign in, approve the access, then type the code Dropbox shows into the application and choose **Confirm code**.
+- **FTP:** enter the server address, port, user name, password, and an existing remote folder, then select **Connect**. FTP does not encrypt the connection; use it only on a network you trust.
+
+A linked account is remembered for the current console user until you choose **Unlink account**. The FTP password is never saved and must be entered again after restarting the application.
+
+The connected service appears as a destination next to **Console** and **USB** when you back up saves or trophies. The application creates the ZIP on the console, uploads it, and checks the uploaded copy; each save goes into its own ZIP. If the upload is cancelled or fails, the ZIP stays on the console. Backups stored in the service are listed on the save and trophy restore screens, and are downloaded and verified before the usual restore confirmation.
+
+The application only reaches the files it created: a folder named `Save Tool Manager` in Google Drive, and its own application folder in OneDrive and Dropbox. See the [privacy policy](PRIVACY.md) for details.
 
 ## Restore a backup
 
@@ -290,6 +307,10 @@ The application's version is shown in the lower-right corner of this panel.
 | The game rejects a restored save | Check title/region, game version, and whether related containers are missing. Keep the original export and your safety backup. |
 
 For an import issue, include the application version, title ID, source format, operation, and error message when reporting it. Diagnostic files are stored under `/data/PhXSaveTool/`, including `import-error.txt`, `import-worker.log`, `startup.txt`, and `exit.log`. Check timestamps: an old error file can remain after a later successful operation.
+
+## Privacy
+
+PhX Save Tool does not collect any data and has no server of its own. See the [privacy policy](PRIVACY.md).
 
 ## Credits and acknowledgements
 

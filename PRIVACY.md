@@ -1,6 +1,6 @@
 # Privacy Policy — PhX Save Tool
 
-Last updated: 12 December 2026 · [Português abaixo](#política-de-privacidade--save-tool-manager)
+Last updated: 13 December 2026 · [Português abaixo](#política-de-privacidade--phx-save-tool)
 
 PhX Save Tool is a free, open-source application that backs up and restores your own game saves and trophy data on your console. This policy explains what the application does with your data.
 
@@ -16,7 +16,7 @@ PhX Save Tool is a free, open-source application that backs up and restores your
 
 **Cloud storage accounts (optional).** If you link Google Drive, OneDrive or Dropbox, you sign in and approve access on the provider's own page, on your phone or computer. The application never sees your password. It receives an access authorization from the provider and stores it only on your console, so that you do not have to link again. It does not read your name, e-mail address or profile.
 
-**FTP (optional).** If you configure an FTP server, its address, user name and password are stored only on your console and are sent only to that server.
+**FTP (optional).** If you configure an FTP server, its address and user name are stored only on your console. The password is never saved: it is kept in memory while the application is open and is sent only to that server.
 
 **Logs.** The application writes technical logs on your console for troubleshooting. They stay on the console and are not transmitted.
 
@@ -26,7 +26,7 @@ The application requests the narrowest access each provider offers:
 
 - **Google Drive:** only the files the application itself created (`drive.file`). It cannot see your other files.
 - **OneDrive:** only the application's own folder (`Files.ReadWrite.AppFolder`), plus permission to stay linked (`offline_access`).
-- **Dropbox:** only the application's own folder ("Apps/PhX Save Tool"), to list, read and write the backup files in it.
+- **Dropbox:** only the application's own folder ("Apps/Save Tool Manager"), to list, read and write the backup files in it.
 
 In that folder the application uploads backups, lists them, and downloads the one you choose to restore. It does not share your files with anyone and does not access anything else in your account.
 
@@ -46,7 +46,7 @@ PhX Save Tool's use of information received from Google APIs adheres to the [Goo
 - Backups in your cloud storage or FTP server stay there until you delete them. You can delete them at any time in the provider's own website or application.
 - "Unlink account" in the application removes the saved authorization from your console. For Google Drive and Dropbox it also revokes the authorization at the provider.
 - You can revoke the application's access at any time in your account settings: [Google](https://myaccount.google.com/permissions), [Microsoft](https://account.live.com/consent/Manage), [Dropbox](https://www.dropbox.com/account/connected_apps).
-- What the application stores on the console (settings, saved authorizations, logs and local backups) is kept in the folder `/data/SaveToolManager` and can be deleted there.
+- What the application stores on the console (settings, saved authorizations, logs and local backups) is kept in the folder `/data/PhXSaveTool` and can be deleted there.
 
 ## Children
 
@@ -58,13 +58,13 @@ Changes to this policy are published on this page, with the date above updated.
 
 ## Contact
 
-Questions about this policy: open an issue at <https://github.com/Phoenixx1202/Save-Tool-Manager/issues>.
+Questions about this policy: open an issue at <https://github.com/Phoenixx1202/PhX-Save-Tool/issues>.
 
 ---
 
 # Política de Privacidade — PhX Save Tool
 
-Última atualização: 12 de dezembro de 2026
+Última atualização: 13 de dezembro de 2026
 
 O PhX Save Tool é um aplicativo gratuito e de código aberto que faz backup e restauração dos seus próprios saves de jogos e dados de troféus no seu console. Esta política explica o que o aplicativo faz com os seus dados.
 
@@ -80,7 +80,7 @@ O PhX Save Tool é um aplicativo gratuito e de código aberto que faz backup e r
 
 **Contas de armazenamento na nuvem (opcional).** Ao vincular Google Drive, OneDrive ou Dropbox, você entra e aprova o acesso na página do próprio provedor, no seu celular ou computador. O aplicativo nunca vê a sua senha. Ele recebe do provedor uma autorização de acesso e a guarda apenas no seu console, para que você não precise vincular de novo. Ele não lê seu nome, e-mail nem perfil.
 
-**FTP (opcional).** Se você configurar um servidor FTP, o endereço, o usuário e a senha ficam guardados apenas no seu console e são enviados apenas a esse servidor.
+**FTP (opcional).** Se você configurar um servidor FTP, o endereço e o usuário ficam guardados apenas no seu console. A senha nunca é gravada: fica na memória enquanto o aplicativo está aberto e é enviada apenas a esse servidor.
 
 **Registros.** O aplicativo grava registros técnicos no console para diagnóstico de problemas. Eles ficam no console e não são transmitidos.
 
@@ -90,7 +90,7 @@ O aplicativo pede o acesso mais restrito que cada provedor oferece:
 
 - **Google Drive:** apenas os arquivos que o próprio aplicativo criou (`drive.file`). Ele não enxerga os seus outros arquivos.
 - **OneDrive:** apenas a pasta do próprio aplicativo (`Files.ReadWrite.AppFolder`), mais a permissão para continuar vinculado (`offline_access`).
-- **Dropbox:** apenas a pasta do próprio aplicativo ("Aplicativos/PhX Save Tool"), para listar, ler e gravar os arquivos de backup nela.
+- **Dropbox:** apenas a pasta do próprio aplicativo ("Aplicativos/Save Tool Manager"), para listar, ler e gravar os arquivos de backup nela.
 
 Nessa pasta o aplicativo envia backups, lista os existentes e baixa o que você escolher restaurar. Ele não compartilha seus arquivos com ninguém e não acessa mais nada na sua conta.
 
@@ -110,7 +110,7 @@ O uso que o PhX Save Tool faz das informações recebidas das APIs do Google seg
 - Os backups no seu armazenamento na nuvem ou servidor FTP ficam lá até você apagá-los. Você pode apagá-los a qualquer momento no site ou aplicativo do próprio provedor.
 - "Desvincular conta" no aplicativo remove do console a autorização guardada. No Google Drive e no Dropbox, também revoga a autorização no provedor.
 - Você pode revogar o acesso do aplicativo a qualquer momento nas configurações da sua conta: [Google](https://myaccount.google.com/permissions), [Microsoft](https://account.live.com/consent/Manage), [Dropbox](https://www.dropbox.com/account/connected_apps).
-- O que o aplicativo guarda no console (configurações, autorizações salvas, registros e backups locais) fica na pasta `/data/SaveToolManager` e pode ser apagado lá.
+- O que o aplicativo guarda no console (configurações, autorizações salvas, registros e backups locais) fica na pasta `/data/PhXSaveTool` e pode ser apagado lá.
 
 ## Crianças
 
@@ -122,4 +122,4 @@ Alterações nesta política são publicadas nesta página, com a data acima atu
 
 ## Contato
 
-Dúvidas sobre esta política: abra uma issue em <https://github.com/Phoenixx1202/Save-Tool-Manager/issues>.
+Dúvidas sobre esta política: abra uma issue em <https://github.com/Phoenixx1202/PhX-Save-Tool/issues>.
