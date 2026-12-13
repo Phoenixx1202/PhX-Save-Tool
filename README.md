@@ -1,4 +1,4 @@
-# Save Tool Manager
+# PhX Save Tool
 
 A homebrew application for PlayStation 5 to browse installed applications, view PS5 trophies, and manage PS4 and PS5 saves using console storage or USB.
 
@@ -22,7 +22,7 @@ PS4 support covers save management in **Saves**. **Installed** and **Trophies** 
 ## Getting started
 
 1. Use a PS5 with a compatible homebrew environment and Legacy/system access enabled.
-2. Install the Save Tool Manager PKG using your usual package installer.
+2. Install the Save Tool PKG using your usual package installer.
 3. Sign in to the local profile that should own the saves or trophies, then launch the application.
 4. Connect your USB drive before opening the application if you plan to use USB backups or imports.
 
@@ -49,7 +49,7 @@ Open **Trophies** to view installed PS5 applications with trophy data. Select a 
 
 Each backup is saved in a new folder and checked before it is listed as complete. The original save remains unchanged. Completed backups appear in **Restore save**, showing their Console or USB location, and remain available after reopening the application.
 
-A slot in Save Tool Manager is a save container exposed by the console. A game may store several in-game save slots inside one container; those internal slots are not listed separately.
+A slot in PhX Save Tool is a save container exposed by the console. A game may store several in-game save slots inside one container; those internal slots are not listed separately.
 
 ## Restore a backup
 
@@ -67,7 +67,7 @@ Games with available backups or import sources can still appear in **Saves** aft
 
 ## Import a save into your account
 
-Use this flow for supported saves from another local user, another user's Save Tool Manager backups, or external files in the import folders described below.
+Use this flow for supported saves from another local user, another user's PhX Save Tool backups, or external files in the import folders described below.
 
 1. Switch to the **destination user** on the PS5.
 2. Open **Options → User Status** and check that the user is **Active**.
@@ -103,7 +103,7 @@ Other local users' supported saves are discovered automatically. Do not move fil
 
 Use the actual title ID in place of `<PPSA>` or `<CUSA>`, such as `PPSA12345` or `CUSA12345`. Preserve capitalization and filenames. Renaming a title folder does not convert a save to another game or region.
 
-### Save Tool Manager backups
+### PhX Save Tool backups
 
 These folders are generated automatically:
 
@@ -195,7 +195,7 @@ This transfers a PS4 save for use by the **PS4 version of the game running on PS
 
 ### Do I need to restore every ZIP?
 
-Each ZIP is independent, but its purpose depends on the game. `GameSave0` and `GameSave1` may represent different playthroughs, while `Global` may contain shared settings or progression. Save Tool Manager does not interpret those game-specific relationships.
+Each ZIP is independent, but its purpose depends on the game. `GameSave0` and `GameSave1` may represent different playthroughs, while `Global` may contain shared settings or progression. PhX Save Tool does not interpret those game-specific relationships.
 
 To reproduce a complete exported state, import and restore the related containers from the same export set. To replace only one playthrough, restore its container only when you know the game does not also need shared data. Keep the game closed until all selected containers are restored.
 
@@ -203,8 +203,8 @@ To reproduce a complete exported state, import and restore the related container
 
 | Input | Requirements |
 | --- | --- |
-| Save Tool Manager PS5 backup | Complete backup folder and valid manifest/files. |
-| Save Tool Manager PS4 backup | Complete backup folder, image, matching key, and valid manifest/files. |
+| PhX Save Tool PS5 backup | Complete backup folder and valid manifest/files. |
+| PhX Save Tool PS4 backup | Complete backup folder, image, matching key, and valid manifest/files. |
 | External PS5 image | Supported `sdimg_*` image under the matching `imports/PS5/<PPSA>/` folder. |
 | External PS4 pair | Matching image and 96-byte key under `imports/PS4/<CUSA>/`. |
 | Apollo PS4 ZIP | One decrypted slot per ZIP, valid `sce_sys/param.sfo`, and the required game metadata/files. |
@@ -232,7 +232,7 @@ The application creates one ZIP for the game's associated trophy sets, preservin
 
 ### Share a trophy backup
 
-Send the **original ZIP created by Save Tool Manager**. Do not extract it, edit its contents, or wrap it in another ZIP. No save files or account folder need to be sent with it.
+Send the **original ZIP created by PhX Save Tool**. Do not extract it, edit its contents, or wrap it in another ZIP. No save files or account folder need to be sent with it.
 
 On the receiving USB, place the ZIP directly inside the matching game's title folder:
 
@@ -257,7 +257,7 @@ Backups from all source accounts are listed together. Restoration uses the **cur
 5. Use **L1 / R1** to select **All**, **Console**, or **USB**, then choose the backup with the directional pad.
 6. Press **X** and review the source backup, destination account, and current and restored trophy counts.
 7. Confirm the restoration and wait for completion. **Circle** leaves the confirmation without changing progress.
-8. Exit Save Tool Manager, restart the PS5, and check the trophies and game in the destination account.
+8. Exit PhX Save Tool, restart the PS5, and check the trophies and game in the destination account.
 
 **Restoration replaces that game's trophy progress; it does not merge achievements.** The backup is adapted to the destination account while preserving the backed-up earned/locked states and dates. A safety copy of the previous destination progress is retained on Console. The original ZIP remains unchanged; restoring to a different account does not change the source account.
 
@@ -293,7 +293,7 @@ For an import issue, include the application version, title ID, source format, o
 
 ## Credits and acknowledgements
 
-Save Tool Manager benefits from the work and shared research of these developers and projects:
+PhX Save Tool benefits from the work and shared research of these developers and projects:
 
 | Developer / project | Contribution or reference |
 | --- | --- |
