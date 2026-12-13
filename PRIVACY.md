@@ -1,12 +1,12 @@
-# Privacy Policy — Save Tool Manager
+# Privacy Policy — PhX Save Tool
 
 Last updated: 12 December 2026 · [Português abaixo](#política-de-privacidade--save-tool-manager)
 
-Save Tool Manager is a free, open-source application that backs up and restores your own game saves and trophy data on your console. This policy explains what the application does with your data.
+PhX Save Tool is a free, open-source application that backs up and restores your own game saves and trophy data on your console. This policy explains what the application does with your data.
 
 ## Summary
 
-- The developer of Save Tool Manager does not operate any server and does not receive, collect, store or sell any of your data.
+- The developer of PhX Save Tool does not operate any server and does not receive, collect, store or sell any of your data.
 - Your backups go only to the destinations you choose: the console's own storage, a USB drive, an FTP server you configure, or your own Google Drive, OneDrive or Dropbox account.
 - The application contains no advertising, no analytics and no tracking.
 
@@ -26,20 +26,20 @@ The application requests the narrowest access each provider offers:
 
 - **Google Drive:** only the files the application itself created (`drive.file`). It cannot see your other files.
 - **OneDrive:** only the application's own folder (`Files.ReadWrite.AppFolder`), plus permission to stay linked (`offline_access`).
-- **Dropbox:** only the application's own folder ("Apps/Save Tool Manager"), to list, read and write the backup files in it.
+- **Dropbox:** only the application's own folder ("Apps/PhX Save Tool"), to list, read and write the backup files in it.
 
 In that folder the application uploads backups, lists them, and downloads the one you choose to restore. It does not share your files with anyone and does not access anything else in your account.
 
 ## Connections the application makes
 
 - To the cloud storage provider or FTP server you linked, when you back up, restore or open the services screen.
-- To GitHub (`api.github.com`), to check whether a new version of Save Tool Manager is available. No personal data is sent in this request.
+- To GitHub (`api.github.com`), to check whether a new version of PhX Save Tool is available. No personal data is sent in this request.
 
 As with any internet connection, these services see your IP address. Their handling of data is governed by their own privacy policies: [Google](https://policies.google.com/privacy), [Microsoft](https://privacy.microsoft.com/privacystatement), [Dropbox](https://www.dropbox.com/privacy), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Google user data
 
-Save Tool Manager's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Data obtained through Google APIs is used only to store and retrieve your own backups, is not transferred to anyone, and is not used for advertising or to train AI models.
+PhX Save Tool's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Data obtained through Google APIs is used only to store and retrieve your own backups, is not transferred to anyone, and is not used for advertising or to train AI models.
 
 ## Keeping and deleting your data
 
@@ -62,15 +62,15 @@ Questions about this policy: open an issue at <https://github.com/Phoenixx1202/S
 
 ---
 
-# Política de Privacidade — Save Tool Manager
+# Política de Privacidade — PhX Save Tool
 
 Última atualização: 12 de dezembro de 2026
 
-O Save Tool Manager é um aplicativo gratuito e de código aberto que faz backup e restauração dos seus próprios saves de jogos e dados de troféus no seu console. Esta política explica o que o aplicativo faz com os seus dados.
+O PhX Save Tool é um aplicativo gratuito e de código aberto que faz backup e restauração dos seus próprios saves de jogos e dados de troféus no seu console. Esta política explica o que o aplicativo faz com os seus dados.
 
 ## Resumo
 
-- O desenvolvedor do Save Tool Manager não opera nenhum servidor e não recebe, coleta, armazena nem vende nenhum dado seu.
+- O desenvolvedor do PhX Save Tool não opera nenhum servidor e não recebe, coleta, armazena nem vende nenhum dado seu.
 - Seus backups vão apenas para os destinos que você escolhe: o armazenamento do próprio console, um pendrive, um servidor FTP configurado por você, ou a sua própria conta do Google Drive, OneDrive ou Dropbox.
 - O aplicativo não tem publicidade, estatísticas de uso nem rastreamento.
 
@@ -90,20 +90,20 @@ O aplicativo pede o acesso mais restrito que cada provedor oferece:
 
 - **Google Drive:** apenas os arquivos que o próprio aplicativo criou (`drive.file`). Ele não enxerga os seus outros arquivos.
 - **OneDrive:** apenas a pasta do próprio aplicativo (`Files.ReadWrite.AppFolder`), mais a permissão para continuar vinculado (`offline_access`).
-- **Dropbox:** apenas a pasta do próprio aplicativo ("Aplicativos/Save Tool Manager"), para listar, ler e gravar os arquivos de backup nela.
+- **Dropbox:** apenas a pasta do próprio aplicativo ("Aplicativos/PhX Save Tool"), para listar, ler e gravar os arquivos de backup nela.
 
 Nessa pasta o aplicativo envia backups, lista os existentes e baixa o que você escolher restaurar. Ele não compartilha seus arquivos com ninguém e não acessa mais nada na sua conta.
 
 ## Conexões que o aplicativo faz
 
 - Com o provedor de armazenamento ou servidor FTP que você vinculou, ao fazer backup, restaurar ou abrir a tela de serviços.
-- Com o GitHub (`api.github.com`), para verificar se há uma versão nova do Save Tool Manager. Nenhum dado pessoal é enviado nessa consulta.
+- Com o GitHub (`api.github.com`), para verificar se há uma versão nova do PhX Save Tool. Nenhum dado pessoal é enviado nessa consulta.
 
 Como em qualquer conexão de internet, esses serviços veem o seu endereço IP. O tratamento de dados por eles segue as políticas de privacidade de cada um: [Google](https://policies.google.com/privacy), [Microsoft](https://privacy.microsoft.com/privacystatement), [Dropbox](https://www.dropbox.com/privacy), [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Dados de usuários do Google
 
-O uso que o Save Tool Manager faz das informações recebidas das APIs do Google segue a [Política de Dados do Usuário dos Serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de Uso Limitado. Os dados obtidos pelas APIs do Google são usados apenas para guardar e recuperar os seus próprios backups, não são transferidos a ninguém e não são usados para publicidade nem para treinar modelos de IA.
+O uso que o PhX Save Tool faz das informações recebidas das APIs do Google segue a [Política de Dados do Usuário dos Serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de Uso Limitado. Os dados obtidos pelas APIs do Google são usados apenas para guardar e recuperar os seus próprios backups, não são transferidos a ninguém e não são usados para publicidade nem para treinar modelos de IA.
 
 ## Guarda e exclusão dos seus dados
 
