@@ -26,7 +26,7 @@ PS4 support covers save management in **Saves**. **Installed** and **Trophies** 
 3. Sign in to the local profile that should own the saves or trophies, then launch the application.
 4. Connect your USB drive before opening the application if you plan to use USB backups or imports.
 
-The application creates its working directory at `/data/SaveToolManager/` after obtaining the required access.
+The application creates its working directory at `/data/PhXSaveTool/` after obtaining the required access.
 
 **Close the game before backing up, importing, or restoring its saves.** Keep the USB connected and let the operation finish before closing the application. Keep an independent copy of saves you want to preserve.
 
@@ -96,10 +96,10 @@ Other local users' supported saves are discovered automatically. Do not move fil
 
 | Purpose | USB | Console |
 | --- | --- | --- |
-| Save backups | `USB:/SaveToolManager/backups/` | `/data/SaveToolManager/backups/` |
-| PS5 trophy backups | `USB:/SaveToolManager/trophies/backups/<PPSA>/` | `/data/SaveToolManager/trophies/backups/<PPSA>/` |
-| External PS5 saves | `USB:/SaveToolManager/imports/PS5/<PPSA>/` | `/data/SaveToolManager/imports/PS5/<PPSA>/` |
-| External PS4 saves and Apollo ZIPs | `USB:/SaveToolManager/imports/PS4/<CUSA>/` | `/data/SaveToolManager/imports/PS4/<CUSA>/` |
+| Save backups | `USB:/PhXSaveTool/backups/` | `/data/PhXSaveTool/backups/` |
+| PS5 trophy backups | `USB:/PhXSaveTool/trophies/backups/<PPSA>/` | `/data/PhXSaveTool/trophies/backups/<PPSA>/` |
+| External PS5 saves | `USB:/PhXSaveTool/imports/PS5/<PPSA>/` | `/data/PhXSaveTool/imports/PS5/<PPSA>/` |
+| External PS4 saves and Apollo ZIPs | `USB:/PhXSaveTool/imports/PS4/<CUSA>/` | `/data/PhXSaveTool/imports/PS4/<CUSA>/` |
 
 Use the actual title ID in place of `<PPSA>` or `<CUSA>`, such as `PPSA12345` or `CUSA12345`. Preserve capitalization and filenames. Renaming a title folder does not convert a save to another game or region.
 
@@ -108,7 +108,7 @@ Use the actual title ID in place of `<PPSA>` or `<CUSA>`, such as `PPSA12345` or
 These folders are generated automatically:
 
 ```text
-SaveToolManager/
+PhXSaveTool/
 └── backups/
     └── <original-user-id>/
         └── <title-id>/
@@ -122,14 +122,14 @@ SaveToolManager/
 
 `backup.json` describes the backup and its file hashes. `save.img` contains the encrypted save image. PS4 backups also require their matching `key.bin`.
 
-Copy the **entire folder hierarchy**, starting with `SaveToolManager/backups/`, when transferring backups to USB. Keep the original user ID and backup folder names. Do not edit the manifest, mix files from different backups, or move `save.img` into `imports`.
+Copy the **entire folder hierarchy**, starting with `PhXSaveTool/backups/`, when transferring backups to USB. Keep the original user ID and backup folder names. Do not edit the manifest, mix files from different backups, or move `save.img` into `imports`.
 
 Backups belonging to another user are offered for import into your account. They must keep their original folder structure.
 
 ### External PS5 save images
 
 ```text
-SaveToolManager/
+PhXSaveTool/
 └── imports/
     └── PS5/
         └── PPSA12345/
@@ -143,7 +143,7 @@ Place supported `sdimg_*` images directly inside the title folder, preserving th
 ### External PS4 image and key pairs
 
 ```text
-SaveToolManager/
+PhXSaveTool/
 └── imports/
     └── PS4/
         └── CUSA12345/
@@ -160,7 +160,7 @@ Encrypted pairs from another console are not guaranteed to be usable. For a save
 ## Import an Apollo PS4 export
 
 1. On the PS4, use **Apollo Save Tool** to export the desired save as a decrypted ZIP.
-2. Copy the complete ZIP directly into `SaveToolManager/imports/PS4/<CUSA>/` on your USB.
+2. Copy the complete ZIP directly into `PhXSaveTool/imports/PS4/<CUSA>/` on your USB.
 3. Keep the archive closed. Do not extract it or wrap it in another ZIP.
 4. On the PS5, use the activated destination account and keep the game closed.
 5. Open **Saves → Restore save**, select the Apollo source, and confirm **Import to my account**.
@@ -169,7 +169,7 @@ Encrypted pairs from another console are not guaranteed to be usable. For a save
 Example for Afterimage:
 
 ```text
-SaveToolManager/
+PhXSaveTool/
 └── imports/
     └── PS4/
         └── CUSA41097/
@@ -227,8 +227,8 @@ The application creates one ZIP for the game's associated trophy sets, preservin
 
 | Destination | Folder |
 | --- | --- |
-| Console | `/data/SaveToolManager/trophies/backups/<PPSA>/` |
-| USB | `USB:/SaveToolManager/trophies/backups/<PPSA>/` |
+| Console | `/data/PhXSaveTool/trophies/backups/<PPSA>/` |
+| USB | `USB:/PhXSaveTool/trophies/backups/<PPSA>/` |
 
 ### Share a trophy backup
 
@@ -237,7 +237,7 @@ Send the **original ZIP created by PhX Save Tool**. Do not extract it, edit its 
 On the receiving USB, place the ZIP directly inside the matching game's title folder:
 
 ```text
-SaveToolManager/
+PhXSaveTool/
 └── trophies/
     └── backups/
         └── PPSA12345/
@@ -265,7 +265,7 @@ The game's registered trophy sets and catalog must match the backup. Missing reg
 
 Restoration has been tested between accounts on the same PS5 and via USB to another PS5. In the cross-console test, the trophies remained after restarting the destination PS5 and opening the game again. Compatibility with every game or firmware is not implied by these tests. PSN synchronization and trophy-level recalculation have not been validated. PS4 trophy backup and restoration are not included.
 
-If restoration reports a recovery problem, keep the original ZIP and the application's local data, and retain `/data/SaveToolManager/trophies.log` for troubleshooting before opening the game.
+If restoration reports a recovery problem, keep the original ZIP and the application's local data, and retain `/data/PhXSaveTool/trophies.log` for troubleshooting before opening the game.
 
 ## User status and activation
 
@@ -280,7 +280,7 @@ The application's version is shown in the lower-right corner of this panel.
 | Problem | What to check |
 | --- | --- |
 | A USB save does not appear | Check the exact folder structure, title ID, filename, and required key or manifest. Connect the drive before reopening the app. |
-| A trophy backup does not appear | Keep the original ZIP directly in `SaveToolManager/trophies/backups/<PPSA>/` and select the matching game. |
+| A trophy backup does not appear | Keep the original ZIP directly in `PhXSaveTool/trophies/backups/<PPSA>/` and select the matching game. |
 | Trophy restoration asks for registration | Open the game once in the destination account, then close it completely and retry. No earned trophies are required. |
 | A newly imported save is not applied in the game | Import prepares a Console backup. Complete the separate Restore confirmation. |
 | A deleted slot cannot be restored | Its backup may lack the metadata required to register it. A supported complete Apollo PS4 export can create a missing slot automatically. |
@@ -289,7 +289,7 @@ The application's version is shown in the lower-right corner of this panel.
 | A batch stops partway through | Check the result and retry only the remaining entries after resolving the reported problem. |
 | The game rejects a restored save | Check title/region, game version, and whether related containers are missing. Keep the original export and your safety backup. |
 
-For an import issue, include the application version, title ID, source format, operation, and error message when reporting it. Diagnostic files are stored under `/data/SaveToolManager/`, including `import-error.txt`, `import-worker.log`, `startup.txt`, and `exit.log`. Check timestamps: an old error file can remain after a later successful operation.
+For an import issue, include the application version, title ID, source format, operation, and error message when reporting it. Diagnostic files are stored under `/data/PhXSaveTool/`, including `import-error.txt`, `import-worker.log`, `startup.txt`, and `exit.log`. Check timestamps: an old error file can remain after a later successful operation.
 
 ## Credits and acknowledgements
 
